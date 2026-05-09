@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stella Yoo— Portfolio</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --text: #1a1a1a;
+      --muted: #666;
+      --accent: #3b5bdb;
+      --border: #e8e8e8;
+      --bg: #fff;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Layout ── */
+    header, main, footer {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    header {
+      padding-top: 4rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    main { padding-top: 3rem; padding-bottom: 4rem; }
+
+    footer {
+      padding-top: 2rem;
+      padding-bottom: 3rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    /* ── Header ── */
+    .name { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+    .tagline { margin-top: 0.5rem; color: var(--muted); font-size: 1.05rem; }
+
+    nav { margin-top: 1.25rem; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+    nav a { color: var(--muted); font-size: 0.9rem; }
+    nav a:hover { color: var(--accent); text-decoration: none; }
+
+    /* ── Sections ── */
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+
+    /* About */
+    .about p { font-size: 1.05rem; color: var(--text); }
+
+    /* Projects */
+    .project-list { display: flex; flex-direction: column; gap: 1.5rem; }
+    .project {
+      padding: 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.15s;
+    }
+    .project:hover { border-color: var(--accent); }
+    .project h3 { font-size: 1rem; font-weight: 600; }
+    .project p { margin-top: 0.4rem; font-size: 0.9rem; color: var(--muted); }
+    .project .tags { margin-top: 0.75rem; display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .tag {
+      font-size: 0.75rem;
+      background: #f0f0f0;
+      color: var(--muted);
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    /* Experience */
+    .exp-list { display: flex; flex-direction: column; gap: 1.25rem; }
+    .exp { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem; }
+    .exp h3 { font-size: 0.95rem; font-weight: 600; }
+    .exp .role { font-size: 0.9rem; color: var(--muted); }
+    .exp .date { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
+
+    /* Contact */
+    .contact-links { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <p class="name">Stella</p>
+    <p class="tagline">Designer &amp; Developer — building things that matter.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>
+        Hi, I'm Stella. I am a year 8 student in the UK who enjoys creative experiences and 
+        likes trying to be ambtitious and trying out new things. I want to share my success 
+        and awards that make me proud.
+
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+
+        <div class="project">
+          <h3><a href="#">Project One</a></h3>
+          <p>A brief description of what this project does and why it's interesting.</p>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+
+        <div class="project">
+          <h3><a href="#">Project Two</a></h3>
+          <p>A brief description of what this project does and why it's interesting.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Data</span>
+          </div>
+        </div>
+
+        <div class="project">
+          <h3><a href="#">Project Three</a></h3>
+          <p>A brief description of what this project does and why it's interesting.</p>
+          <div class="tags">
+            <span class="tag">Design</span>
+            <span class="tag">Figma</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="exp-list">
+
+        <div class="exp">
+          <div>
+            <h3>Company Name</h3>
+            <p class="role">Role / Position</p>
+          </div>
+          <p class="date">2023 — Present</p>
+        </div>
+
+        <div class="exp">
+          <div>
+            <h3>Company Name</h3>
+            <p class="role">Role / Position</p>
+          </div>
+          <p class="date">2021 — 2023</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a href="mailto:your@email.com">Email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Stella. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
